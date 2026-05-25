@@ -1,0 +1,17 @@
+PUT YOUR PHOTOS IN THIS FOLDER
+================================
+profile.jpg   → headshot / profile photo
+blazer.jpg    → formal blazer photo
+iskcon.jpg    → ISKCON initiation 2018
+iit.jpg       → IIT-BHU campus photo
+school.jpg    → school photo
+office1.jpg   → Company 1 photo
+office2.jpg   → Company 2 photo
+office3.jpg   → Company 3 photo
+
+After copying photos, open src/data.ts and fill PHOTOS at the top.
+export const PHOTOS = {
+  hero:    '/profile.jpg',
+  blazer:  '/blazer.jpg',
+  iskcon:  '/iskcon.jpg',
+};
